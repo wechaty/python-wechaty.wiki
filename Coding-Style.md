@@ -59,3 +59,19 @@ Personally, I think second way can be concise, shorter and simple 😂😂😂.
 Good to read your sharing and thoughts.
 
 I agree with you that the variable name with `s` suffix for collections is concise, short and simple. On the other side, the `_list` suffix will be a little verbose but make a strong meaning for the variable: it's a collection.
+
+## log style
+There are some conventions in log name and output format.
+
+- how to get `log` in specific module?
+
+```python
+# RoomInvitation.py
+import logging
+log = logging.getLogger('RoomInvitation') # got by module_name
+```
+
+- how to output log information?
+```
+log.info('topic() <%s>', self) # log with function name -> func() <%s>
+```
