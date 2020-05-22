@@ -12,7 +12,7 @@
 - `plans`
     update [python-wechaty-getting-started](https://github.com/wechaty/python-wechaty-getting-started) repo.
     - @wj-Mcat 
-      - [x] `gist-bot.pt`
+      - [ ] `gist-bot.pt`
       - [ ] `busy-bot.py`
       - [ ] `demo-in-tutorial.py`
       - [ ] `friendship-bot.py`
