@@ -28,14 +28,19 @@
 **2020.5.31 meeting.**
 - problems
    - internal error from hostie-server : 
-```shell
-receive <error> event <(<Status.INTERNAL: 13>,
-```
+
+   ```shell
+   receive <error> event <(<Status.INTERNAL: 13>,
+   ```
    - unsupported api error
-```shell
-2020-05-30 09:36:06,746 - Wechaty - INFO - receive <error> event <(<Status.INTERNAL: 13>, 'Wechaty Puppet Unsupported API Error. Learn More At https://github.com/wechaty/wechaty-puppet/wiki/Compatibility', None)>
-2020-05-30 09:36:06 INFO wechaty.py <error_listener> receive <error> event <(<Status.INTERNAL: 13>, 'Wechaty Puppet Unsupported API Error. Learn More At https://github.com/wechaty/wechaty-puppet/wiki/Compatibility', None)>
-```
+
+   ```shell
+   2020-05-30 09:36:06,746 - Wechaty - INFO - receive <error> event <(<Status.INTERNAL: 13>, 'Wechaty Puppet 
+   Unsupported API Error. Learn More At https://github.com/wechaty/wechaty-puppet/wiki/Compatibility', None)>
+   2020-05-30 09:36:06 INFO wechaty.py <error_listener> receive <error> event <(<Status.INTERNAL: 13>, 'Wechaty 
+   Puppet Unsupported API Error. Learn More At https://github.com/wechaty/wechaty-puppet/wiki/Compatibility', 
+   None)>
+   ```
     - can't login after logout
     - can't get media file from mssage.
     - speed of the python-wechaty is too slow
