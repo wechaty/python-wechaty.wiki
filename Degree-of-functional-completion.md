@@ -42,7 +42,7 @@
  修改备注|✅|univerone|
  添加好友|✅|univerone|
  自动通过好友|✅|univerone|
- 好友列表|||
+ 好友列表|✅|univerone|
  好友详情|||
  **<其他>**|  |
  登录事件|||
