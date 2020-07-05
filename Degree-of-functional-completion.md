@@ -43,7 +43,7 @@
  添加好友|✅|univerone|
  自动通过好友|✅|univerone|
  好友列表|✅|univerone|
- 好友详情|||
+ 好友详情|✅|univerone|
  **<其他>**|  |
  登录事件|||
  扫码状态|||
